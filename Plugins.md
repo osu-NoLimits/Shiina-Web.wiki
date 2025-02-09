@@ -42,6 +42,22 @@ Add these dependencies to your build system:
 		<version>1906ecee69</version>
 	</dependency>
 </dependencies>
+<build>
+	<plugins>
+		<!-- Maven Jar Plugin -->
+		<plugin>
+			<groupId>org.apache.maven.plugins</groupId>
+			<artifactId>maven-jar-plugin</artifactId>
+			<version>3.3.0</version>
+			<configuration>
+				<!-- Exclude dependencies -->
+				<includeDependencies>false</includeDependencies>
+				<!-- Output directory -->
+				<outputDirectory>${project.basedir}/../builds</outputDirectory>
+			</configuration>
+		</plugin>
+	</plugins>
+</build>
 ```
 
 ## Project Structure
