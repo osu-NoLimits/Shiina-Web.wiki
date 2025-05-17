@@ -20,7 +20,7 @@ To create a new theme, follow these steps:
    - **Important:** Ensure that the `name` matches the directory name and that `included` is set to `false`.
 
 3. **Create the Style File:**
-   - Inside the theme directory, create a `style.yml` file with the following content:
+   - Inside the theme directory, create a `style.css` file with the following content:
 
      ```css
      /*!
